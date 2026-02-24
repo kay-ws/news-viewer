@@ -1,0 +1,9 @@
+name = "news-viewer"
+main = "src/index.tsx"
+compatibility_date = "2025-02-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "KEYWORDS_KV"
+id = "7bd9f9f0cb554f9390ac159eb77dcb9d"
+preview_id = "7bd9f9f0cb554f9390ac159eb77dcb9d"
