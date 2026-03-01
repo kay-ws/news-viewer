@@ -4,7 +4,7 @@ export function Layout({ children }: { children: unknown }) {
       <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>ニュースリーダー</title>
+        <title>News Viewer</title>
         <script src="https://unpkg.com/htmx.org@2.0.4" crossorigin="anonymous" />
         <style>{`
           *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
